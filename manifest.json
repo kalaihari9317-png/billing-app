@@ -1,0 +1,15 @@
+{
+  "name": "கடை பில்லிங்",
+  "short_name": "பில்லிங்",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117",
+  "icons": [
+    {
+      "src": "https://api.iconify.design/twemoji:shopping-bags.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
